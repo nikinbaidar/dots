@@ -15,7 +15,7 @@ restart_preview() {
 }
 
 if [[ ! -d .quarto ]] ; then
-    cd ~/notes
+    cd ~/Mugen/notes
 fi
 
 start_preview &

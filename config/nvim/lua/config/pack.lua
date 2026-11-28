@@ -37,7 +37,7 @@ vim.pack.add({
 require("mason").setup()
 require("mini.pairs").setup()
 require("mini.icons").setup()
-require("oil").setup()
+require("oil").setup({columns={}})
 require("todo-comments").setup({signs=false})
 require("ibl").setup({scope={enabled=false}})
 require("plugins.ayu")
