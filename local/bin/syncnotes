@@ -1,20 +1,12 @@
 #!/usr/bin/env bash
 
-cd /home/nikin/notes
+cd /home/nikin/Mugen/notes
 
-
-case $1 in
-    -p) 
-        timeout 30 bash -c 'until git pull; do sleep 1; done'
-        ;;
-    *) 
-        if [[ -n "$(git status -s)" ]]; then
-            git add .
-            git commit -m "syncnotes $(date +'%F %R')"
-            git push
-            dm "Syncnotes complete!" &
-        else
-            dm "Nothing to push" &
-        fi
-        ;;
-esac
+if [[ -n "$(git status -s)" ]]; then
+    git add --all
+    git commit -m "syncnotes $(date +'%F %R')"
+    git push
+    dm -msg "Syncnotes complete!" &
+else
+    dm -msg "Nothing to push" &
+fi

@@ -46,15 +46,3 @@ function hb() {
 function weather() {
   curl wttr.in/${1}
 }
-
-
-function def() {
-    sdcv -n --utf8-output --color "$@" 2>&1 | \
-        fold --width=$(tput cols) | \
-        less --quit-if-one-screen -RX
-    }
-
-function shutdown() {
-    syncnotes
-    /usr/bin/shutdown $1    
-}
