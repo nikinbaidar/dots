@@ -79,7 +79,12 @@ begin_recording () {
 
     read W H X Y <<< $(xrandr | awk '/ primary / { split($4,a,"[+x]"); print a[1], a[2], a[3], a[4] }')
 
-    if [ -d "$metadata" ]; then
+
+    if grep -q "paused=true" $metadata/info; then
+        msg="Recording resumed"
+    elif [ -d "$metadata" ]; then
+        echo "There is a recording in progress. End that first."
+        exit 1
         msg="Recording resumed"
     else
         mkdir -p "$metadata"
