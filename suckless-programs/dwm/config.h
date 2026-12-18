@@ -48,7 +48,7 @@ static const Rule rules[] = {
      * TODO: Optimize later for multimonitor setups.                                                                                                         
      *
      *                                                               M  C  F       x,  y,  r,  b   */
-    {"Rustdesk",                  NULL,         NULL,     1 << 5,   -1, 0, 0,    -1, },
+    // {"Rustdesk",                  NULL,         NULL,     1 << 5,   -1, 0, 0,    -1, },
     {"sent",                      NULL,         NULL,     1 << 8,   -1, 0, 0,    -1, },
     {NULL,                        "keepassxc",  NULL,     SPTAG(0), -1, 0, 0,    -1, },
     {"st-floating",               "spnotes",    NULL,     SPTAG(1), -1, 1, 1,    -1, },
