@@ -45,6 +45,10 @@
       "rev": "194492ac65136f5ad94e1815624cc8c2c59851c1",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
+    "oil.nvim": {
+      "rev": "b73018b75affd13fa38e2fc94ef753b465f770d7",
+      "src": "https://github.com/stevearc/oil.nvim"
+    },
     "otter.nvim": {
       "rev": "0c8ee9b6744e499406ae7da7ca75e753a8ee0698",
       "src": "https://github.com/jmbuhr/otter.nvim"

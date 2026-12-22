@@ -13,6 +13,7 @@ alias less="less --quit-if-one-screen -X --RAW-CONTROL-CHARS"
 alias octave="octave --silent"
 alias sudo="sudo "
 alias pqiv="pqiv 2> /dev/null"
+alias abook="abook -f ~/Mugen/abook/addressbook"
 ## Works with .pptx and .docx POST DEPRECATION
 alias convert2pdf="soffice --headless --convert-to pdf"
 alias py2nb="jupytext --to notebook"
