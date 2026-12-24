@@ -4,7 +4,6 @@ output-filename = "/tmp/screenshot.png"
 early-exit = true
 default-hide-toolbars = true
 disable-notifications = true
-corner-roundness = 0
 resize = { mode="smart" }
 floating-hack = true
 annotation-size-factor = 2
@@ -13,19 +12,19 @@ actions-on-enter = ["save-to-file"]
 actions-on-right-click = ["save-to-clipboard"]
 copy-command = "xclip -selection clipboard -t image/png"
 
-# Tool selection keyboard shortcuts (since 0.20.0)
+# Tool selection keyboard shortcuts (since 0.23)
 [keybinds]
-pointer = "p"
-crop = "c"
-brush = "b"
-line = "i"
-arrow = "z"
-rectangle = "r"
-ellipse = "e"
-text = "t"
-marker = "m"
-blur = "u"
-highlight = "h"
+"p" = "pointer" 
+"c" = "crop" 
+"b" = "brush" 
+"i" = "line" 
+"z" = "arrow" 
+"r" = "rectangle" 
+"e" = "ellipse" 
+"t" = "text" 
+"m" = "marker" 
+"u" = "blur" 
+"h" = "highlight" 
 
 # Custom colours for the colour palette
 [color-palette]
