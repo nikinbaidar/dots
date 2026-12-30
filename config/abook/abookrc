@@ -1,21 +1,2 @@
 set index_format = "{name:22} {email:40} {phone:20|workphone|mobile} {notes:50}"
 set sort_field=name
-set use_colors=true
-
-set color_header_fg=white
-set color_header_bg=black
-
-set color_footer_fg=white
-set color_footer_bg=blue
-
-set color_list_even_fg=white
-set color_list_even_bg=default
-
-set color_list_odd_fg=white
-set color_list_odd_bg=default
-
-set color_list_header_fg=cyan
-set color_list_header_bg=default
-
-set color_list_highlight_fg=black
-set color_list_highlight_bg=cyan
